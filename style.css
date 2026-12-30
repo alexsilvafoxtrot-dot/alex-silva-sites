@@ -181,6 +181,9 @@ h1,h2,h3{font-family:var(--font-head);line-height:1.15;letter-spacing:-.01em}
   color:var(--cyan);font-weight:700;font-size:15px;text-decoration:none;
 }
 .proof-link:hover{text-decoration:underline;text-underline-offset:4px}
+.proof-more{text-align:center;margin-top:40px}
+.proof-more .btn{min-height:52px}
+.proof-more-note{color:var(--muted);font-size:14px;margin-top:14px}
 
 /* ---------- Como funciona ---------- */
 .steps{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;position:relative}
